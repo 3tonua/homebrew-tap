@@ -18,5 +18,10 @@ cask "leftoken" do
 
   uninstall quit: "com.3tonua.leftoken"
 
-  zap trash: "~/Library/Preferences/com.3tonua.leftoken.plist"
+  zap trash: [
+    "~/Library/Caches/com.3tonua.leftoken",
+    "~/Library/HTTPStorages/com.3tonua.leftoken",
+    "~/Library/HTTPStorages/com.3tonua.leftoken.binarycookies",
+    "~/Library/Preferences/com.3tonua.leftoken.plist",
+  ]
 end
