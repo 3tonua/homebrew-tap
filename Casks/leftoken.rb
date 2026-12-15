@@ -1,6 +1,6 @@
 cask "leftoken" do
-  version "0.4.5"
-  sha256 "93d180349a9c52abe960e8195ba3b22426a555333a5583041a81d086806a2001"
+  version "0.5.0"
+  sha256 "52e687b87cf41acf75640e66895635f525769d112df7d1a62eee93c76f4fc46c"
 
   url "https://github.com/3tonua/leftoken/releases/download/v#{version}/Leftoken-#{version}.zip"
   name "Leftoken"
